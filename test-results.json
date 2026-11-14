@@ -1,0 +1,128 @@
+{
+  "passed": 24,
+  "total": 24,
+  "failed": [],
+  "results": [
+    {
+      "name": "Initial student dashboard; approved history; practice Not Started; no camera",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Three-step wizard isolates controls and supports safe back navigation",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Unsupported type and oversized file show actionable errors",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Actual JPG/PNG selection, page previews and two-page PDF demo",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Remove and replace individual page without losing other valid page",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "All students overview + two live records + search/filter empty state",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Six questions navigable consecutively without skipping or overrunning",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "OCR verifies sequentially; teacher may accept transcription without forced match",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Bulk OCR and grades require explicit teacher acknowledgment; auto grading",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Grade override and undo; confirmed Q2 error removed from evidence count",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Evidence modal + independent gap rejection/alert dismissal gate",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Publication privacy, draft isolation, teacher-only result, student-specific report",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Independent student practice, results, OCR/grades/alerts and publication",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Published history survives a new upload and simulated browser reload",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Reset restores both students: zero answers, no approvals or decisions",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Reset after BOTH students publish clears approvals, practice, filters and returns seed history",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Two published assessments retain correct pupil names in teacher reports and overview",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Student identity and hidden teacher-only changes remain isolated across pupils",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Transient notification disappears before five seconds",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Grade 5 German questions, localized source, feedback and practice choices",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Question keyboard shortcuts and Escape dialog behavior",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Blocked OCR during rescan; student replaces only requested page; teacher resumes",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Desktop, tablet and mobile layouts: no horizontal page overflow in main screens",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "No uncaught browser JavaScript errors",
+      "status": "PASS",
+      "detail": ""
+    }
+  ],
+  "uncaught_errors": []
+}
